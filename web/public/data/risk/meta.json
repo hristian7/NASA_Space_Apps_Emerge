@@ -2,7 +2,7 @@
   "engine_ready": true,
   "example": false,
   "model_version": "lightgbm-v3",
-  "made_at": "2026-12-14T16:44:33.807498Z",
+  "made_at": "2026-12-15T07:51:41.063594Z",
   "grid_g": 0.25,
   "level_bands": [
     0.01,
@@ -20,25 +20,25 @@
     38
   ],
   "days": {
-    "today": "2026-12-14",
-    "tomorrow": "2026-12-15"
+    "today": "2026-12-15",
+    "tomorrow": "2026-12-16"
   },
-  "fire_weather_run": "2026-12-12",
+  "fire_weather_run": "2026-12-13",
   "sources": [
     {
       "name": "NASA GFWED lead +3 forecast for today",
-      "url": "https://portal.nccs.nasa.gov/datashare/GlobalFWI/v2.0/fwiCalcs.GEOS-5/Default/GEOS-5/2026/2026121100/FWI.GEOS-5.Daily.Default.2026121100.20261214.nc",
-      "date": "2026-12-11"
-    },
-    {
-      "name": "NASA GFWED lead +3 forecast for tomorrow",
       "url": "https://portal.nccs.nasa.gov/datashare/GlobalFWI/v2.0/fwiCalcs.GEOS-5/Default/GEOS-5/2026/2026121200/FWI.GEOS-5.Daily.Default.2026121200.20261215.nc",
       "date": "2026-12-12"
     },
     {
+      "name": "NASA GFWED lead +3 forecast for tomorrow",
+      "url": "https://portal.nccs.nasa.gov/datashare/GlobalFWI/v2.0/fwiCalcs.GEOS-5/Default/GEOS-5/2026/2026121300/FWI.GEOS-5.Daily.Default.2026121300.20261216.nc",
+      "date": "2026-12-13"
+    },
+    {
       "name": "NASA FIRMS NOAA-20 detections",
       "url": "https://firms.modaps.eosdis.nasa.gov/",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     {
       "name": "MODIS MCD12Q1 2021 land class mosaic, CC BY-SA 4.0",
@@ -53,7 +53,7 @@
     {
       "name": "NOAA GFS 00 UTC forecast run of D-2 (NOAA Open Data Dissemination)",
       "url": "https://registry.opendata.aws/noaa-gfs-bdp-pds/",
-      "date": "2026-12-13"
+      "date": "2026-12-14"
     },
     {
       "name": "NASA SEDAC GPW v4.11 population density 2020, CC BY 4.0",
@@ -74,8 +74,8 @@
   "v3": {
     "mode": "on",
     "shown": true,
-    "computed_for": "2026-12-15",
-    "gfs_run": "2026-12-13",
+    "computed_for": "2026-12-16",
+    "gfs_run": "2026-12-14",
     "missed_rain_runs": []
   }
 }
