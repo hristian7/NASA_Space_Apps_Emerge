@@ -1,1 +1,1 @@
-{"grid_g":0.25,"columns":["spot_id","p","level","usual","fwi"],"days":{"2026-12-15":[[311817,null,null,null,null]],"2026-12-16":[[311817,null,null,null,null]]},"context_corrections":{"2026-12-15":{},"2026-12-16":{}}}
+{"grid_g":0.25,"columns":["spot_id","p","level","usual","fwi"],"days":{"2026-12-16":[[311817,null,null,null,null]],"2026-12-17":[[311817,null,null,null,null]]},"context_corrections":{"2026-12-16":{},"2026-12-17":{}}}
